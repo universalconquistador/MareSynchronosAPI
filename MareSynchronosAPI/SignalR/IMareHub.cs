@@ -106,6 +106,8 @@ public interface IMareHub
     Task<int> GroupPrune(GroupDto group, int days, bool execute);
 
     Task UserAddPair(UserDto user, bool pairingNotice);
+    Task<bool> UserBlockPair(UserBlockPairDto dto);
+    Task<List<UserBlockedPairDto>> UserGetBlockedPairs();
     Task UserDelete();
     Task<List<OnlineUserIdentDto>> UserGetOnlinePairs(CensusDataDto? censusDataDto);
     Task<List<UserFullPairDto>> UserGetPairedClients();
