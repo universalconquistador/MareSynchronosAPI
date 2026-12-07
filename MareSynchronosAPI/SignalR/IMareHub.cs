@@ -96,8 +96,8 @@ public interface IMareHub
     Task GroupDelete(GroupDto group);
     Task<List<BannedGroupUserDto>> GroupGetBannedUsers(GroupDto group);
     Task<GroupJoinInfoDto> GroupJoin(GroupPasswordDto passwordedGroup);
-    Task<bool> GroupJoinFinalize(GroupJoinDto passwordedGroup);
-    Task<bool> GroupZoneJoin(GroupZoneJoinDto groupZoneJoin);
+    Task<GroupJoinResult> GroupJoinFinalize(GroupJoinDto passwordedGroup);
+    Task<GroupJoinResult> GroupZoneJoin(GroupZoneJoinDto groupZoneJoin);
     Task GroupLeave(GroupDto group);
     Task GroupRemoveUser(GroupPairDto groupPair);
     Task GroupSetUserInfo(GroupPairUserInfoDto groupPair);
