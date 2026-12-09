@@ -9,5 +9,6 @@ public enum GroupJoinResult
     MaximumJoined,
     WrongPassword,
     Invalid,
-    Unknown
+    Unknown,
+    AlreadyJoined
 }
